@@ -1,15 +1,78 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <title>Latihan GA4 & GTM</title>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-542FRHWQ');</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Latihan GA4 & GTM Sandbox</title>
+
+  <!-- Google Tag Manager (GTM-542FRHWQ) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-542FRHWQ');
+  </script>
   <!-- End Google Tag Manager -->
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --success: #10b981;
+      --warning: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 24px 16px 80px; }
+    .container { max-width: 960px; margin: 0 auto; display: grid; gap: 24px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    header h1 { font-size: 1.45rem; margin-bottom: 6px; }
+    header p { color: var(--muted); font-size: 0.92rem; }
+    .badge { display: inline-block; background: #1d4ed8; color: #dbeafe; padding: 2px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; margin-top: 8px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 768px) { .grid-2 { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .card h2 { font-size: 1.08rem; margin-bottom: 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .product-list { display: grid; gap: 12px; }
+    .product-item { background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .product-info h3 { font-size: 0.98rem; }
+    .product-info span { color: var(--success); font-weight: 600; font-size: 0.9rem; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    button, .btn-link {
+      cursor: pointer; border: none; border-radius: 8px; padding: 9px 14px;
+      font-size: 0.85rem; font-weight: 600; transition: 0.15s; text-decoration: none; display: inline-block;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-warning { background: var(--warning); color: #1e293b; }
+    .btn-warning:hover { opacity: 0.9; }
+    .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--primary); }
+    .btn-success { background: var(--success); color: #064e3b; width: 100%; padding: 12px; font-size: 0.95rem; }
+    .btn-success:hover { opacity: 0.9; }
+    .cart-box { margin-top: 16px; background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+    .cart-row { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 8px; }
+    input, select {
+      width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: #0f172a; color: var(--text); margin-bottom: 12px; font-size: 0.9rem;
+    }
+    label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 4px; }
+    .console-box {
+      background: #020617; border: 1px solid #1e293b; border-radius: 8px; padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem;
+      max-height: 240px; overflow-y: auto; color: #38bdf8;
+    }
+    .utm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+    .utm-item { background: #0f172a; padding: 8px; border-radius: 6px; border: 1px solid var(--border); font-size: 0.8rem; }
+    .utm-item strong { display: block; color: var(--muted); font-size: 0.72rem; }
+    .scroll-section { min-height: 360px; display: flex; flex-direction: column; justify-content: space-between; }
+  </style>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -17,9 +80,223 @@
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <h1>Website Latihan GA4</h1>
-  <button id="btn-beli">Klik Tombol Tes</button>
-  <br><br>
-  <a href="https://www.google.com" target="_blank">Link Keluar (Tes Enhanced Measurement)</a>
+  <div class="container">
+    <header>
+      <h1>Website Latihan GA4</h1>
+      <p>Gabungan elemen pengujian dasar GTM (Click ID & Outbound Link) dengan simulasi E-Commerce DataLayer & UTM.</p>
+      <span class="badge">Container Aktif: GTM-542FRHWQ</span>
+    </header>
+
+    <!-- BAGIAN 0: ELEMEN KODE LAMA (KOMPATIBEL DENGAN TRIGGER LAMA) -->
+    <section class="card">
+      <h2>0. Zona Uji Dasar (Elemen Kode Sebelumnya)</h2>
+      <p style="color: var(--muted); font-size: 0.88rem; margin-bottom: 12px;">
+        Elemen di bawah ini mempertahankan <code>id="btn-beli"</code> dan tautan keluar lama agar pemicu GTM yang sudah kamu buat tetap berjalan tanpa perubahan.
+      </p>
+      <div class="actions">
+        <button id="btn-beli" class="btn-warning">Klik Tombol Tes</button>
+        <a href="https://www.google.com" target="_blank" rel="noopener" id="link-keluar-lama" class="btn-link btn-outline">Link Keluar (Tes Enhanced Measurement)</a>
+      </div>
+    </section>
+
+    <!-- BAGIAN 1 & 2: SIMULASI FUNNEL E-COMMERCE & LEAD FORM -->
+    <div class="grid-2">
+      <section class="card">
+        <h2>1. Katalog Produk (Uji view_item & add_to_cart)</h2>
+        <div class="product-list">
+          <div class="product-item">
+            <div class="product-info">
+              <h3>Template Looker Studio GA4</h3>
+              <span>Rp 150.000</span>
+            </div>
+            <div class="actions">
+              <button class="btn-outline btn-view" data-id="SKU-01" data-name="Template Looker Studio GA4" data-price="150000">Detail</button>
+              <button class="btn-primary btn-cart" data-id="SKU-01" data-name="Template Looker Studio GA4" data-price="150000">+ Keranjang</button>
+            </div>
+          </div>
+
+          <div class="product-item">
+            <div class="product-info">
+              <h3>Panduan Audit GTM & DataLayer</h3>
+              <span>Rp 100.000</span>
+            </div>
+            <div class="actions">
+              <button class="btn-outline btn-view" data-id="SKU-02" data-name="Panduan Audit GTM & DataLayer" data-price="100000">Detail</button>
+              <button class="btn-primary btn-cart" data-id="SKU-02" data-name="Panduan Audit GTM & DataLayer" data-price="100000">+ Keranjang</button>
+            </div>
+          </div>
+
+          <div class="product-item">
+            <div class="product-info">
+              <h3>Paket Simulasi SQL & Excel</h3>
+              <span>Rp 250.000</span>
+            </div>
+            <div class="actions">
+              <button class="btn-outline btn-view" data-id="SKU-03" data-name="Paket Simulasi SQL & Excel" data-price="250000">Detail</button>
+              <button class="btn-primary btn-cart" data-id="SKU-03" data-name="Paket Simulasi SQL & Excel" data-price="250000">+ Keranjang</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-box">
+          <div class="cart-row">
+            <span>Item di Keranjang:</span>
+            <strong id="cart-count">0 item</strong>
+          </div>
+          <div class="cart-row">
+            <span>Total Nilai Transaksi:</span>
+            <strong id="cart-total">Rp 0</strong>
+          </div>
+          <label for="promo-code">Kode Promo (Opsional)</label>
+          <input type="text" id="promo-code" placeholder="Contoh: BELAJARGA4" />
+          <button id="btn-purchase" class="btn-success">Selesaikan Pembelian (Purchase)</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Form Prospek & Unduhan (Uji Form & File)</h2>
+        <form id="form-lead">
+          <label for="lead-name">Nama Lengkap</label>
+          <input type="text" id="lead-name" required placeholder="Masukkan nama" />
+
+          <label for="lead-service">Topik Konsultasi</label>
+          <select id="lead-service">
+            <option value="setup_ga4">Setup GA4 & GTM</option>
+            <option value="audit_tracking">Audit Conversion Tracking</option>
+            <option value="dashboard_bi">Pembuatan Dashboard Looker</option>
+          </select>
+
+          <button type="submit" id="btn-submit-lead" class="btn-primary" style="width:100%;">Kirim Permintaan (generate_lead)</button>
+        </form>
+
+        <hr style="border-color: var(--border); margin: 20px 0;" />
+
+        <h3 style="font-size: 0.95rem; margin-bottom: 10px;">Elemen Interaksi Tambahan</h3>
+        <div class="actions">
+          <button id="btn-download-pdf" class="btn-outline" data-file="studi-kasus-ga4.pdf">Unduh Studi Kasus (PDF)</button>
+          <a href="https://analytics.google.com/" target="_blank" rel="noopener" id="link-outbound-ga" class="btn-link btn-outline">Buka Google Analytics ↗</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- BAGIAN 3: LIVE UTM & DATALAYER INSPECTOR -->
+    <section class="card">
+      <h2>3. Live UTM & DataLayer Monitor (Validasi Lokal)</h2>
+      <div class="utm-grid">
+        <div class="utm-item"><strong>utm_source</strong><span id="disp-source">(direct)</span></div>
+        <div class="utm-item"><strong>utm_medium</strong><span id="disp-medium">(none)</span></div>
+        <div class="utm-item"><strong>utm_campaign</strong><span id="disp-campaign">(not set)</span></div>
+      </div>
+      <div class="console-box" id="datalayer-log">
+        // Log peristiwa dataLayer akan muncul di sini saat kamu berinteraksi...
+      </div>
+    </section>
+
+    <!-- BAGIAN 4: AREA SCROLL DEPTH -->
+    <section class="card scroll-section">
+      <div>
+        <h2>4. Area Uji Scroll Depth (25% — 100%)</h2>
+        <p style="color: var(--muted); font-size: 0.9rem;">
+          Area ini digunakan untuk menguji pemicu <strong>Scroll Depth</strong> di GTM (25%, 50%, 75%, 90%).
+        </p>
+      </div>
+      <p style="color: var(--muted); font-size: 0.85rem;">Batas bawah halaman pengujian (100% Scroll Target).</p>
+    </section>
+  </div>
+
+  <script>
+    // 1. Baca & tampilkan parameter UTM dari URL
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById('disp-source').textContent = params.get('utm_source') || '(direct)';
+    document.getElementById('disp-medium').textContent = params.get('utm_medium') || '(none)';
+    document.getElementById('disp-campaign').textContent = params.get('utm_campaign') || '(not set)';
+
+    // Helper push ke dataLayer + tampilkan di layar
+    const logBox = document.getElementById('datalayer-log');
+    function pushEvent(payload) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(payload);
+      const line = document.createElement('div');
+      line.style.marginBottom = '6px';
+      line.textContent = `[${new Date().toLocaleTimeString()}] ` + JSON.stringify(payload);
+      logBox.prepend(line);
+    }
+
+    // 2. State Keranjang Belanja
+    let cart = [];
+    function updateCartUI() {
+      const total = cart.reduce((sum, item) => sum + item.price, 0);
+      document.getElementById('cart-count').textContent = `${cart.length} item`;
+      document.getElementById('cart-total').textContent = `Rp ${total.toLocaleString('id-ID')}`;
+    }
+
+    // Event: view_item
+    document.querySelectorAll('.btn-view').forEach(btn => {
+      btn.addEventListener('click', () => {
+        pushEvent({
+          event: 'view_item',
+          currency: 'IDR',
+          value: Number(btn.dataset.price),
+          items: [{ item_id: btn.dataset.id, item_name: btn.dataset.name, price: Number(btn.dataset.price) }]
+        });
+      });
+    });
+
+    // Event: add_to_cart
+    document.querySelectorAll('.btn-cart').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = { item_id: btn.dataset.id, item_name: btn.dataset.name, price: Number(btn.dataset.price), quantity: 1 };
+        cart.push(item);
+        updateCartUI();
+        pushEvent({
+          event: 'add_to_cart',
+          currency: 'IDR',
+          value: item.price,
+          items: [item]
+        });
+      });
+    });
+
+    // Event: purchase (menggunakan #btn-purchase agar tidak bentrok dengan #btn-beli)
+    document.getElementById('btn-purchase').addEventListener('click', () => {
+      const activeItems = cart.length > 0 ? cart : [{ item_id: 'SKU-TEST', item_name: 'Produk Uji Cepat', price: 50000, quantity: 1 }];
+      const totalValue = activeItems.reduce((sum, item) => sum + item.price, 0);
+      const coupon = document.getElementById('promo-code').value.trim() || undefined;
+
+      pushEvent({
+        event: 'purchase',
+        transaction_id: 'TRX-' + Math.floor(100000 + Math.random() * 900000),
+        currency: 'IDR',
+        value: totalValue,
+        coupon: coupon,
+        items: activeItems
+      });
+
+      cart = [];
+      updateCartUI();
+    });
+
+    // Event: generate_lead
+    document.getElementById('form-lead').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const service = document.getElementById('lead-service').value;
+      pushEvent({
+        event: 'generate_lead',
+        lead_category: service,
+        currency: 'IDR',
+        value: 25000
+      });
+      e.target.reset();
+    });
+
+    // Event: file_download simulasi
+    document.getElementById('btn-download-pdf').addEventListener('click', (e) => {
+      pushEvent({
+        event: 'file_download',
+        file_name: e.target.dataset.file,
+        file_extension: 'pdf'
+      });
+    });
+  </script>
 </body>
 </html>
